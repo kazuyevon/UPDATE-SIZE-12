@@ -1,0 +1,16 @@
+# Fichiers de configuration sensibles
+config.data
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
